@@ -1,0 +1,9 @@
+
+{
+  "name": "FixIt - On-Demand Professional Repair Services",
+  "description": "A comprehensive platform connecting customers with reliable local repair experts for automotive, electrical, plumbing, and home maintenance needs.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
